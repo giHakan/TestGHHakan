@@ -17,3 +17,15 @@
 ## Mein nächstes Ziel
 
 GitHub professionell nutzen.
+
+## Ziel
+Meine GitHub-Lerndokumentation verbessern.
+
+## Aufgaben
+- [x] Git-Grundlagen dokumentieren
+- [x] Branches erklären
+- [x] Pull Requests beschreiben
+- [x] Eigene Beispiele hinzufügen
+
+## Erfolgskriterium
+Alle Grundlagen sind verständlich dokumentiert.
