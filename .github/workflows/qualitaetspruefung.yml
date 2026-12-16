@@ -8,11 +8,11 @@ on:
   pull_request:
     branches: [main]
 
-permissions:
-  contents: read
+permissions:  # Weil Workflow muss Lesend zugreifen um das existenz einer Datei zu checken
+  contents: read  # Lesender Zugriff
 
 jobs:
-  projekt-test:
+  projekt-test: 
     runs-on: ubuntu-latest
 
     steps:
