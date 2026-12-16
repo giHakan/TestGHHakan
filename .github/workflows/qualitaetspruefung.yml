@@ -1,1 +1,30 @@
 
+
+name: Qualitaetspruefung
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  projekt-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository herunterladen
+        uses: actions/checkout@v6
+
+      - name: README pruefen
+        run: |
+          test -f README.md
+          test -s README.md
+          echo "README ist vorhanden und nicht leer."
+
+      - name: Pruefung abschliessen
+        run: echo "Alle Projektpruefungen bestanden!"
+  
