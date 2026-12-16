@@ -1,1 +1,23 @@
 
+
+name: Meine erste Automation
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  begruessung:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Begruessung
+        run: echo "Herzlichen Glueckwunsch! Dein Workflow funktioniert."
+
+      - name: Datum anzeigen
+        run: date
+
+      - name: Erfolg melden
+        run: echo "GitHub Actions hat alles ausgefuehrt."
+  
