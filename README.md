@@ -5,7 +5,7 @@
 - Eigene Projekte erstellen
 - Workflows verstehen
 
-# Mein Fortschritt Nööö das ist richtig so
+# Mein Fortschritt. hayir burasi dogru
 
 ## Was ich gelernt habe
 
