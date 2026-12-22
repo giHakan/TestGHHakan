@@ -1,0 +1,23 @@
+
+# Temporäre Dateien
+*.tmp
+*.bak
+
+# Lokale Betriebssystemdateien
+.DS_Store
+Thumbs.db
+
+# Lokale Entwicklungsumgebung
+.env
+.env.local
+
+# Editor-Einstellungen
+.vscode/
+.idea/
+
+# Build-Ergebnisse
+dist/
+build/
+
+# Protokolldateien
+*.log
