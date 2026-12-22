@@ -106,3 +106,26 @@ Zeitpunkt festgelegt.
 
 ## Vorschau
 ![Mein 1. Bild](assets/meinBild.png)
+
+Beispiel für LernProjekt: 
+
+mein-erster-erfolg/
+│
+├── README.md
+├── index.html
+├── .gitignore
+│
+├── assets/
+│   ├── images/
+│   └── screenshots/
+│
+├── docs/
+│   ├── lernplan.md
+│   └── anleitungen.md
+│
+├── tests/
+│   └── beispieltest.txt
+│
+└── .github/
+    ├── workflows/
+    └── ISSUE_TEMPLATE/
