@@ -21,6 +21,8 @@ GitHub professionell nutzen.
 ## Ziel
 Meine GitHub-Lerndokumentation verbessern.
 
+
+
 ## Aufgaben
 - [x] Git-Grundlagen dokumentieren
 - [x] Branches erklären
@@ -100,3 +102,7 @@ Pull Request mit deiner Änderung.
 
 Eine Lizenz wird zu einem späteren
 Zeitpunkt festgelegt.
+
+
+## Vorschau
+![Mein 1. Bild](assets/meinBild.png)
